@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This extension is no longer maintained by Grafana Labs.** You're welcome to fork it and continue its development under your own namespace.
+
 [![GitHub Release](https://img.shields.io/github/v/release/grafana/xk6-client-prometheus-remote)](https://github.com/grafana/xk6-client-prometheus-remote/releases/)
 [![Go Report Card](https://goreportcard.com/badge/github.com/grafana/xk6-client-prometheus-remote)](https://goreportcard.com/report/github.com/grafana/xk6-client-prometheus-remote)
 [![GitHub Actions](https://github.com/grafana/xk6-client-prometheus-remote/actions/workflows/validate.yml/badge.svg)](https://github.com/grafana/xk6-client-prometheus-remote/actions/workflows/validate.yml)
